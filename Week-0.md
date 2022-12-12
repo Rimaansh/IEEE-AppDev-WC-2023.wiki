@@ -47,3 +47,7 @@ Follow any of the given links for the same:
 * https://docs.flutter.dev/get-started/install
 * https://medium.com/@kaustubh8g/how-to-install-and-setup-flutter-to-run-your-first-app-a5dc71a669b
 * https://youtu.be/hfz_AraTk_k - If you prefer a video over the article.
+
+In case you couldn't follow the above steps:
+
+[Much detailed video explanation!](https://drive.google.com/drive/folders/16TCSgUbtUC06QdKFEQd0Z8EXd7-zyy8e?usp=share_link)
